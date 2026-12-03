@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:Fed Discussion - Vice Chair for Supervision Michelle W. Bowman
 DTSTART:20261106T171500Z
 DTEND:20261106T173000Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:30b8b93def57aa4cdf7fa9c9391ff0cf28b2c4cb16e61eca82840f96d9de053d@fed-c
  alendar
 DESCRIPTION:Supervision and Regulation\nAt the University of Mississippi B
@@ -22,7 +22,7 @@ BEGIN:VEVENT
 SUMMARY:Fed Discussion - Vice Chair for Supervision Michelle W. Bowman
 DTSTART:20261109T134000Z
 DTEND:20261109T135500Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:15935e93ae9356321958e81144e9a9ae0e8f99a8401611d53334d1344c251d62@fed-c
  alendar
 DESCRIPTION:Community Banking\nAt the Mutual Board Summit Conference\, Bos
@@ -36,7 +36,7 @@ BEGIN:VEVENT
 SUMMARY:Fed Speech - Governor Christopher J. Waller
 DTSTART:20261110T090000Z
 DTEND:20261110T091500Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:157523636949a68d0ddfa5c54b46ae57ebe56dab2dd62535b450899a04d8b295@fed-c
  alendar
 DESCRIPTION:Economic Outlook\nAt The Bank of England and its Watchers Conf
@@ -50,7 +50,7 @@ BEGIN:VEVENT
 SUMMARY:Fed Speech - Vice Chair for Supervision Michelle W. Bowman
 DTSTART:20261110T203000Z
 DTEND:20261110T204500Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:d2a0d6c9b55747e56862aa7c2162caff41d173f59fe4170a03537cc34c0db7e7@fed-c
  alendar
 DESCRIPTION:Economic Outlook\nAt the C. Peter McColough Series on Internat
@@ -64,7 +64,7 @@ BEGIN:VEVENT
 SUMMARY:Fed Speech - Vice Chair for Supervision Michelle W. Bowman
 DTSTART:20261110T233000Z
 DTEND:20261110T234500Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:0fb139819bd8c5c8a82b471d6c005d2f1bf63eb62b468ff1a73306946889c3a0@fed-c
  alendar
 DESCRIPTION:Economic Outlook\nAt A View from the Federal Reserve Board (vi
@@ -78,7 +78,7 @@ BEGIN:VEVENT
 SUMMARY:Fed Speech - Governor Michael S. Barr
 DTSTART:20261112T150000Z
 DTEND:20261112T151500Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:11a05782246eb360aa154f115d890d66f8120932f18b4e5adc5906ce20e465d8@fed-c
  alendar
 DESCRIPTION:Artificial Intelligence and Inequality\nAt A Conversation with
@@ -92,7 +92,7 @@ BEGIN:VEVENT
 SUMMARY:Fed Discussion - Vice Chair for Supervision Michelle W. Bowman
 DTSTART:20261113T155000Z
 DTEND:20261113T160500Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:a52a4af2d18d91587356e24358c7a3b7d75260ad59451d772414e88dd5122948@fed-c
  alendar
 DESCRIPTION:Supervision and Regulation\nAt the Connecticut Bankers Associa
@@ -106,7 +106,7 @@ BEGIN:VEVENT
 SUMMARY:Fed Speech - Vice Chair Philip N. Jefferson
 DTSTART:20261114T000000Z
 DTEND:20261114T001500Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:d0a3dfa597dc35dde9ce24c234e19cab83da20a050117974eff6dca1274f0dfd@fed-c
  alendar
 DESCRIPTION:New Technology\, Old Questions: Assessing Productivity Puzzles
@@ -121,7 +121,7 @@ BEGIN:VEVENT
 SUMMARY:Fed Speech - Governor Michael S. Barr
 DTSTART:20261116T100000Z
 DTEND:20261116T101500Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:9d42ad6ed61b4e16ebe62dd2603206ccfbf1bef61ef82c1292b24285c9991fd3@fed-c
  alendar
 DESCRIPTION:Artificial Intelligence and Financial Stability\nAt the 7th AC
@@ -135,7 +135,7 @@ BEGIN:VEVENT
 SUMMARY:Fed Speech - Chairman Kevin Warsh
 DTSTART:20261116T170000Z
 DTEND:20261116T171500Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:4f24937b093ed67d0992036d6bf36813f0fb9ab8411c453f30477c806c095ac9@fed-c
  alendar
 DESCRIPTION:Opening Remarks\nAt the Federal Reserveâs Productivity an
@@ -150,7 +150,7 @@ BEGIN:VEVENT
 SUMMARY:Fed Speech - Governor Christopher J. Waller
 DTSTART:20261117T141000Z
 DTEND:20261117T142500Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:c7cf33dcdc67965857faea8a7f5c9878784aa988ede9c008f5a636702698fb47@fed-c
  alendar
 DESCRIPTION:Payments\nAt The Clearing House (TCH) Annual Conference\, New 
@@ -164,7 +164,7 @@ BEGIN:VEVENT
 SUMMARY:Fed Speech - Governor Michael S. Barr
 DTSTART:20261118T183500Z
 DTEND:20261118T185000Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:8ba81ca3c52e095a8586195cd37089f7ea185836772615d1a3085f7bfca8bcc9@fed-c
  alendar
 DESCRIPTION:Community Development Investments\nAt Making Missing Markets: 
@@ -179,7 +179,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC Minutes
 DTSTART:20261118T190000Z
 DTEND:20261118T191500Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:1f9c9f66c50e4f6cbb90d74efb5766544c601ec1bceb90e36b20b8206f739412@fed-c
  alendar
 DESCRIPTION:Meeting of October 27-28\n\nSource: https://www.federalreserve
@@ -192,7 +192,7 @@ BEGIN:VEVENT
 SUMMARY:Fed Discussion - Vice Chair Philip N. Jefferson
 DTSTART:20261119T142500Z
 DTEND:20261119T144000Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:ef91f74a80de3648950f47104e1d9c7ea4280551567fe9221729c369f46e0a7e@fed-c
  alendar
 DESCRIPTION:Economic Shocks\nAt the International Monetary Fund (IMF) and 
@@ -207,7 +207,7 @@ BEGIN:VEVENT
 SUMMARY:Fed Discussion - Governor Michael S. Barr
 DTSTART:20261119T191500Z
 DTEND:20261119T193000Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:e840d9417627592fbdc4bb01c6b3d2f699d9c1d30a15ef6823561ab8d44ad6d8@fed-c
  alendar
 DESCRIPTION:Artificial Intelligence\nAt the FinRegLab 2026 AI Symposium\, 
@@ -221,7 +221,7 @@ BEGIN:VEVENT
 SUMMARY:Fed Speech - Governor Christopher J. Waller
 DTSTART:20261120T132500Z
 DTEND:20261120T134000Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:df1a31a14abcd6bd1281a12e0ae11ade9b06115aaa04e8bf0e03138c362f3452@fed-c
  alendar
 DESCRIPTION:Welcoming Remarks\nAt the College Fed Challenge Finals\n\nSour
@@ -234,7 +234,7 @@ BEGIN:VEVENT
 SUMMARY:Fed Speech - Governor Lisa D. Cook
 DTSTART:20261120T171500Z
 DTEND:20261120T173000Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:596bef47ebdc3b26f4ba06826c74c8b3b214d4c3f0f265fb340c3d451f56c66c@fed-c
  alendar
 DESCRIPTION:The U.S. Economy in Global Context\nAt the Annual Conference o
@@ -248,7 +248,7 @@ BEGIN:VEVENT
 SUMMARY:Fed Speech - Vice Chair for Supervision Michelle W. Bowman
 DTSTART:20261125T122500Z
 DTEND:20261125T124000Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:4a133ee6a342480a0ad098d18b8347c77e8b99d477a5eed92b5fc4bd1e95a4f6@fed-c
  alendar
 DESCRIPTION:Modernizing Banking Supervision: A Shared Agenda for the Ameri
@@ -264,7 +264,7 @@ BEGIN:VEVENT
 SUMMARY:Beige Book
 DTSTART:20261125T190000Z
 DTEND:20261125T191500Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:ce8c2d0faffc1908da6272b6d5d7a6b55c9a2541947390a562ddce16753ace2a@fed-c
  alendar
 DESCRIPTION:\n\nSource: https://www.federalreserve.gov/newsevents/2026-nov
@@ -277,7 +277,7 @@ BEGIN:VEVENT
 SUMMARY:Fed Testimony - Vice Chair for Supervision Michelle W. Bowman
 DTSTART:20261201T150000Z
 DTEND:20261201T151500Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:4a598d84dae75ef7fa4db9e9989d0bc3a1da938fa08f3a7f17fb096c7dabe5a9@fed-c
  alendar
 DESCRIPTION:Hearing on Oversight of Prudential Regulators\nBefore the U.S.
@@ -291,7 +291,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC Rate Decision (Meeting)
 DTSTART:20261209T190000Z
 DTEND:20261209T191500Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:bae53bcc727ae95b417b8c1a2a8c2b19bca9b7351034ea1c6055e61e75bea86b@fed-c
  alendar
 DESCRIPTION:Two-day meeting\, December 8 - 9\nPress Conference\n\nSource: 
@@ -304,7 +304,7 @@ BEGIN:VEVENT
 SUMMARY:FOMC Press Conference
 DTSTART:20261209T193000Z
 DTEND:20261209T194500Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:19e67f123295f2a91447699345341f096b69f0191157327a774d36e717af7917@fed-c
  alendar
 DESCRIPTION:\n\nSource: https://www.federalreserve.gov/newsevents/2026-dec
@@ -314,10 +314,39 @@ TRANSP:TRANSPARENT
 URL:https://www.federalreserve.gov/newsevents/2026-december.htm
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Fed Discussion - Governor Christopher J. Waller
+DTSTART:20261211T190000Z
+DTEND:20261211T191500Z
+DTSTAMP:20261203T230051Z
+UID:e5b0d0e0d66ee0f71005ba21e9f955cbdd12e1f937b3e6a1a2eec28cbb9bf48d@fed-c
+ alendar
+DESCRIPTION:Payments\nAt the Atlantic Council's 2026 Transatlantic Forum o
+ n GeoEconomics\, Miami\, Fla.\n\nSource: https://www.federalreserve.gov/ne
+ wsevents/2026-december.htm\nEnd time is a 15-minute display placeholder\, 
+ not the official duration.
+TRANSP:TRANSPARENT
+URL:https://www.federalreserve.gov/newsevents/2026-december.htm
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fed Speech - Governor Lisa D. Cook
+DTSTART:20261211T191500Z
+DTEND:20261211T193000Z
+DTSTAMP:20261203T230051Z
+UID:710887627097ed1ab7584828a4c03a91db79e5dc404008368f66dfca17ac676f@fed-c
+ alendar
+DESCRIPTION:Continuous Improvement in Financial Stability Analysis\nAt A C
+ onversation with Governor Lisa D. Cook hosted by the New York Association 
+ for Business Economics (NYABE)\, New York\, N.Y.\n\nSource: https://www.fe
+ deralreserve.gov/newsevents/2026-december.htm\nEnd time is a 15-minute dis
+ play placeholder\, not the official duration.
+TRANSP:TRANSPARENT
+URL:https://www.federalreserve.gov/newsevents/2026-december.htm
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:FOMC Minutes
 DTSTART:20261230T190000Z
 DTEND:20261230T191500Z
-DTSTAMP:20261201T070050Z
+DTSTAMP:20261203T230051Z
 UID:aa8b823efe7cf98f380a74110d457b6b59c9c0836c1fc60b01cbc702bb93e734@fed-c
  alendar
 DESCRIPTION:Meeting of December 8-9\n\nSource: https://www.federalreserve.
