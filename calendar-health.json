@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-12-16T04:31:18+00:00",
+  "checked_at_utc": "2027-01-01T17:40:45+00:00",
   "calendar_url": "https://raw.githubusercontent.com/rickeylau/fed-calendar/main/fed.ics",
-  "sha256": "dfcb93671b6a8f491d245445caf807cef62c39bb20b666548ed58f6eddc054ba",
-  "event_count": 28,
-  "unique_uid_count": 28,
-  "events_today_or_later": 2,
-  "first_event_date": "2026-11-06",
-  "last_event_date": "2026-12-30",
+  "sha256": "f85793c6ea459078debafee5ae3a813c781f8447658a6a76d6657e532e254abb",
+  "event_count": 15,
+  "unique_uid_count": 15,
+  "events_today_or_later": 5,
+  "first_event_date": "2026-12-01",
+  "last_event_date": "2027-01-07",
   "status": "ok",
   "warnings": []
 }
